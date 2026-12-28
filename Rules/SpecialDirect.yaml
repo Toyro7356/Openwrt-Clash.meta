@@ -5,10 +5,10 @@ payload:
   - DOMAIN-SUFFIX,zoot.plus
 #DDNS
   - DOMAIN-SUFFIX,dyndns.com
-  - DOMAIN,egaleco.dynv6.net
 #Flowercloud
   - DOMAIN,api-huacloud.net
   - DOMAIN,api.linkcube.dev
 #Qbittorrent
   - PROCESS-NAME,qbittorrent-nox
   - DOMAIN-SUFFIX,asus.com
+  - DOMAIN-SUFFIX,host.apad.pro
